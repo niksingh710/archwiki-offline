@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=2.0
+Type=Application
+Name=Arch Wiki Offline
+Comment=Offline ArchWiki documentation browser with language selection
+Exec=archwiki-offline-gui
+Icon=help-browser
+Terminal=false
+Categories=System;Documentation;
+Keywords=archwiki;documentation;offline;
